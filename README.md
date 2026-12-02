@@ -2,6 +2,10 @@
 
 A self-contained Windows PC port of **Assassin's Creed Identity**. Download the packaged build from the [latest release](https://github.com/impala19067-hub/ACIdentity-PC/releases/latest).
 
+I promise you that this port will give you the most authentic experience, I have added an custom Key Binding mechanism that will let u add any key to the game in order to make ur gameplay feel comfortable and as you know that in many PC Port the mouse/cursor is visible to screen and feels annoying So, I have solved that problem too as mouse blends with the game and helps you navigate the camera as in real PC games. Let me know if Port lacks something, I will try and update it again, I am currently trying to make it more modder friendly too which will help you add custom outfits and skins and graphics enhancements and I will keep trying to update it untill it is all set to enjoy and help u give more authentic PC game experience then it is giving right now, to the perfection!
+
+This PC Port was only possible because of @ChinmayaGit So, CHeers to him and on Behalf of gaming community thank him whole heartedly. If you want this game on android, I suggest that you check out his work too. 
+
 ## Requirements
 
 - **OS:** Windows 10 or Windows 11 (64-bit)
@@ -48,3 +52,9 @@ Each PC runs its own local `8080` server for campaigns and saves. One player hos
 Verified: single-player cold boot, `GLES: 3` rendering, `Alt+Enter`/`F11`, splash/logo UI, server `--self-test`, ZIP CRC, and local Co-Op/PvP sync inside *Monteriggioni* using a simulated TCP peer on `127.0.0.1:8081`.
 
 Not externally playtested across separate machines: multi-PC Internet NAT traversal, a complete end-to-end playthrough of all 21 missions, and interactive console-desktop cursor locking.
+
+Once again, I only modified this content to run on PC and most of the work on it was done by @ChinmayaGit, Thank You.
+
+## Inspired from
+
+https://github.com/ChinmayaGit/AC_Identity-Rebuild
